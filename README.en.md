@@ -71,8 +71,20 @@ This is a record-by-record organization of an existing source table, not a compl
 Statuses and parameters in the entries are historical descriptions; this documentation round ran no live re-verification, so nothing here describes the current state of production environments.
 Where the original search trail is incomplete, we say so instead of passing off today's official docs as the source used back then.
 
-Sibling "no-pit" repos: [no-pit-qwen38](https://github.com/arthurlin1979/no-pit-qwen38) (Qwen3.8 chat template), [no-pit-glm](https://github.com/arthurlin1979/no-pit-glm) (GLM-5.3-Flash three-layer defense), [no-pit-deepseek](https://github.com/arthurlin1979/no-pit-deepseek) (DeepSeek Maya-DS).
 
 For new issues, first classify: Google rule, gws / SDK behavior, or application integration problem; update the existing entry for similar problems.
 Before including third-party text or code, confirm the file, pinned version, and license, and keep the required notices and modification marks; otherwise keep a verifiable link or leave it out.
 Private source notes, customer data, environment configs, conversation logs, and Git history are not part of this package.
+
+## The no-pit family
+
+Sibling "no-pit" open-source repos, cross-linked from every homepage:
+
+| Repo | What it covers |
+|---|---|
+| [no-pit-llm-test-100](https://github.com/arthurlin1979/no-pit-llm-test-100) | LLM agent exam: hard v1.3 (100 items) + easy v0.1 (105 items), scorer and benchmark reports |
+| [no-pit-qwen38](https://github.com/arthurlin1979/no-pit-qwen38) | Qwen3.8 output templates (chat template) |
+| [no-pit-qwen4](https://github.com/arthurlin1979/no-pit-qwen4) | Qwen4-35B-A3B output-discipline contract (encoder injection + tool discipline) |
+| [no-pit-glm](https://github.com/arthurlin1979/no-pit-glm) | GLM-5.3-Flash three-layer defense (output discipline + OpenAI-compatible proxy) |
+| [no-pit-deepseek](https://github.com/arthurlin1979/no-pit-deepseek) | DeepSeek V4.1 Flash / Maya-DS output contract, slots cache and reapply scripts |
+| [no-pit-google-workspace](https://github.com/arthurlin1979/no-pit-google-workspace) (this repo) | Google Workspace integration field guide for AI agents |

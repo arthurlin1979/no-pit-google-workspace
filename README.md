@@ -71,8 +71,20 @@
 條目中的狀態與參數是原紀錄的歷史描述；本次文件整理沒有重新跑 live 驗證，不能據此判斷目前正式環境的狀態。
 歷史搜尋鏈未完整保留的地方會揭露，不以今天找到的官方文件冒充當年採用解法的確切出處。
 
-同系列「不踩坑」repo：[no-pit-qwen38](https://github.com/arthurlin1979/no-pit-qwen38)（Qwen3.8 輸出模板）、[no-pit-glm](https://github.com/arthurlin1979/no-pit-glm)（GLM-5.3-Flash 三層防護）、[no-pit-deepseek](https://github.com/arthurlin1979/no-pit-deepseek)（DeepSeek Maya-DS）。
 
 新增內容時，先判斷是 Google 規則、gws／SDK 行為或應用程式整合問題；同類問題更新原條目。
 收錄第三方原文或程式前，要確認具體檔案的來源、固定版本及授權，保留必要聲明與修改標示；無法確認就只留可核對的連結或暫不收錄。
 私人原始紀錄、客戶資料、環境設定、對話紀錄與 Git 歷史不屬於這份文件包。
+
+## no-pit 家族
+
+同系列「不踩坑」開放原始碼 repo，首頁互相連結：
+
+| Repo | 內容 |
+|---|---|
+| [no-pit-llm-test-100](https://github.com/arthurlin1979/no-pit-llm-test-100) | LLM agent 考卷：困難版 v1.3（100 題）＋簡單版 v0.1（105 題）、判分與實測報告 |
+| [no-pit-qwen38](https://github.com/arthurlin1979/no-pit-qwen38) | Qwen3.8 系列輸出模板（chat template） |
+| [no-pit-qwen4](https://github.com/arthurlin1979/no-pit-qwen4) | Qwen4-35B-A3B 輸出紀律合約（encoder 注入＋工具紀律） |
+| [no-pit-glm](https://github.com/arthurlin1979/no-pit-glm) | GLM-5.3-Flash 三層防護（輸出紀律＋OpenAI 相容 proxy） |
+| [no-pit-deepseek](https://github.com/arthurlin1979/no-pit-deepseek) | DeepSeek V4.1 Flash／Maya-DS 輸出合約、slots cache 與重套腳本 |
+| [no-pit-google-workspace](https://github.com/arthurlin1979/no-pit-google-workspace) （本 repo） | Google Workspace 整合踩坑指南（AI agent 角度） |
